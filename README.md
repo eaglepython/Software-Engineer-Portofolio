@@ -20,6 +20,24 @@ Building practical, well-tested applications across the web, AI, and quantitativ
 
 ---
 
+## Problem
+
+My engineering work lives across a lot of separate repositories, from full-stack apps to AI governance prototypes to quantitative research. Spread out like that, it is hard for anyone to see what I actually build or to judge the quality honestly.
+
+## Goal
+
+Give my work one clear home. I wanted a single site that presents each project plainly, links straight to the live demo and the source, and stays easy for me to keep current as the work grows.
+
+## Approach
+
+The site is a React application built with Create React App and styled with Tailwind CSS, deployed to GitHub Pages. Projects are grouped by area, full-stack web, AI governance, and quantitative research, and each entry names its real stack and links to a demo and the repository. Prototypes that run on sample or simulated data are labeled that way so nothing reads as more than it is.
+
+## Impact
+
+The result is a clean, maintainable personal site that represents my engineering work accurately and gives people one honest place to review it and reach the underlying code.
+
+---
+
 ## About
 
 I am a full-stack engineer who works across the stack, from React front ends to Python and Node back ends, with a focus on AI and ML integration and quantitative finance. I care about clean, maintainable code, honest documentation, and systems someone else can run and understand.
